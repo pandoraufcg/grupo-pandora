@@ -200,6 +200,17 @@ h3,h4{color:var(--ink)}
 .news-dots button{width:8px;height:8px;border-radius:999px;border:0;padding:0;background:#c3d3e2;cursor:pointer;transition:width .25s var(--ease),background .25s}
 .news-dots button[aria-current="true"]{width:24px;background:linear-gradient(90deg,#1977b4,#22b1a2)}
 
+
+/* Vários botões nos destaques */
+.news-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px}
+.news-card .news-meta+.news-actions{margin-top:0}
+.studio-btn-row{border:1px solid rgba(151,180,208,.5);border-radius:14px;padding:12px;margin-bottom:10px;background:rgba(246,250,254,.6)}
+.studio-btn-row-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.studio-btn-row-grid label{display:flex;flex-direction:column;gap:4px;font-size:12.5px;font-weight:650}
+.studio-btn-row-grid label[hidden]{display:none}
+.studio-btn-row-grid input,.studio-btn-row-grid select{width:100%;box-sizing:border-box;padding:9px 10px;border:1px solid rgba(151,180,208,.7);border-radius:10px;font:inherit;font-weight:400}
+.studio-btn-remove{margin-top:10px;background:none;border:1px solid #d9534f;color:#b3312d;border-radius:999px;padding:6px 14px;font-size:12.5px;cursor:pointer}
+@media(max-width:560px){.studio-btn-row-grid{grid-template-columns:1fr}}
 /* ---------- Botões ---------- */
 .news-cta,.edit-button,.studio-add{
   position:relative;display:inline-flex;align-items:center;justify-content:center;gap:9px;
@@ -1068,7 +1079,7 @@ html.rv-on .rv.in{opacity:1;transform:translate3d(0,0,0)}
 </nav><header class="cover"><img alt="Capa do site PANDORA" src="public/CAPAN.png"></header>
 <main>
 <div aria-labelledby="tab-inicio" class="tab-panel active" id="painel-inicio" role="tabpanel" style="">
-<section id="noticias"><div class="w"><h2>Destaques</h2><div class="u rb"></div><div class="news-carousel" data-index="0"><article class="news-card news-current"><span class="news-label">RESULTADO 16/11</span><h3>PANDORA divulga resultado final e lista de selecionados do processo seletivo</h3><p>O Grupo de Pesquisa PANDORA torna público o resultado final e a lista de selecionados do seu processo seletivo para novos participantes. Foram ofertadas 12 (doze) vagas, distribuídas entre as linhas de pesquisa TED, GIO e CTS.</p><div class="news-meta"><span>Resultado: 16 de novembro de 2026</span></div><a class="news-cta" href="#pandora:editais">Saiba mais ↗</a></article><article class="news-card"><span class="news-label">NOTÍCIA</span><h3>PANDORA organiza trabalhos para o IV SEMABIO</h3><p>O Grupo de Pesquisa e Laboratório PANDORA (UACB/CSTR/UFCG) está organizando a submissão de trabalhos para o IV SEMABIO — Semana Acadêmica de Ciências Biológicas, que traz como tema "Entre memórias e perspectivas: moldando um futuro a partir da Educação".</p><div class="news-meta"><span>De 30 novembro a 2 de dezembro</span></div><a class="news-cta" target="_blank" rel="noopener noreferrer" href="https://doity.com.br/iv-semabio--semana-academica-de-ciencias-biologicas">Acesse o site do IV SEMABIO ↗</a></article></div><div class="news-carousel-controls"><button type="button" data-news-prev="" aria-label="Notícia anterior">‹</button><div class="news-dots"><button type="button" data-dot="0" aria-label="Ir para notícia 1" aria-current="true"></button><button type="button" data-dot="1" aria-label="Ir para notícia 2" aria-current="false"></button></div><button type="button" data-news-next="" aria-label="Próxima notícia">›</button></div>
+<section id="noticias"><div class="w"><h2>Destaques</h2><div class="u rb"></div><div class="news-carousel" data-index="0"><article class="news-card studio-hidden"><span class="news-label">RESULTADO 16/11</span><h3>PANDORA divulga resultado final e lista de selecionados do processo seletivo</h3><p>O Grupo de Pesquisa PANDORA torna público o resultado final e a lista de selecionados do seu processo seletivo para novos participantes. Foram ofertadas 12 (doze) vagas, distribuídas entre as linhas de pesquisa TED, GIO e CTS.</p><div class="news-meta"><span>Resultado: 16 de novembro de 2026</span></div><a class="news-cta" href="#pandora:editais">Saiba mais ↗</a></article><article class="news-card studio-hidden"><span class="news-label">NOTÍCIA</span><h3>PANDORA organiza trabalhos para o IV SEMABIO</h3><p>O Grupo de Pesquisa e Laboratório PANDORA (UACB/CSTR/UFCG) está organizando a submissão de trabalhos para o IV SEMABIO — Semana Acadêmica de Ciências Biológicas, que traz como tema "Entre memórias e perspectivas: moldando um futuro a partir da Educação".</p><div class="news-meta"><span>De 30 novembro a 2 de dezembro</span></div><a class="news-cta" target="_blank" rel="noopener noreferrer" href="https://doity.com.br/iv-semabio--semana-academica-de-ciencias-biologicas">Acesse o site do IV SEMABIO ↗</a></article><article class="news-card news-current"><span class="news-label">NOTÍCIA</span><h3>Feirão de Profissões da UFCG: confira os materiais apresentados</h3><p>O Grupo de Pesquisa PANDORA participou do Feirão de Profissões da UFCG e disponibiliza os materiais apresentados durante o evento. Acesse o link abaixo para conferir:</p><div class="news-actions"><a class="news-cta" target="_blank" rel="noopener noreferrer" href="https://pandoraufcg.github.io/mulheresSTEM/">Professoras pesquisadoras da UFCG/CSTR ↗</a><a class="news-cta" target="_blank" rel="noopener noreferrer" href="https://pandoraufcg.github.io/TED/">Guia de Prompts: como usar a IA para aprender ↗</a></div></article></div><div class="news-carousel-controls" hidden=""><button type="button" data-news-prev="" aria-label="Notícia anterior">‹</button><div class="news-dots"><button type="button" data-dot="0" aria-label="Ir para notícia 1" aria-current="true"></button></div><button type="button" data-news-next="" aria-label="Próxima notícia">›</button></div>
 
 </div></section><section id="sobre"><div class="w"><div class="sheet"><h2 class="heading">O que é o PANDORA?</h2><div class="rainbow-rule"></div><div class="definition"><div class="definition-art"><img alt="Caixa aberta com circuitos coloridos, símbolo do PANDORA" decoding="async" loading="lazy" src="public/CAIXA.png"></div><div aria-label="Significado da sigla PANDORA" class="acronym"><div class="acronym-row" style="--c:#1263a0"><b>P</b><i></i><span>Práticas</span></div><div class="acronym-row" style="--c:#17a5a5"><b>A</b><i></i><span>Analíticas e</span></div><div class="acronym-row" style="--c:#6da941"><b>N</b><i></i><span>Narrativas de</span></div><div class="acronym-row" style="--c:#e7b11d"><b>D</b><i></i><span>Democratização</span></div><div class="acronym-row" style="--c:#ee6b26"><b>O</b><i></i><span>Ontologia e</span></div><div class="acronym-row" style="--c:#d62950"><b>R</b><i></i><span>Resistência</span></div><div class="acronym-row" style="--c:#8b2a9e"><b>A</b><i></i><span>Ativa</span></div></div></div><div class="body-copy"><p>O PANDORA é um macroprojeto e grupo de pesquisa voltado ao Ensino de Ciências e Tecnologias. Inspirado no gesto de abrir caixas-pretas da ciência e da tecnologia, propõe uma reestruturação teórico-metodológica da iniciação à pesquisa, articulando formação investigativa, criticidade e compromisso social.</p><p>Suas ações valorizam narrativas historicamente silenciadas, problematizam as relações entre ciência, tecnologia, sociedade e ambiente, e promovem práticas de democratização do conhecimento, resistência ativa e formação de professoras(es)-pesquisadoras(es).</p></div></div></div></section><section class="alt" id="linhas"><div class="w"><h2>Linhas temáticas</h2><div class="u rb"></div><div class="g">
 <div class="c th" style="--c:#1764a0"><div class="theme-pic"><img alt="Símbolo da linha GIO" decoding="async" loading="lazy" src="public/GIO.png"></div><h3>GIO</h3><div class="theme-bar"></div><small>Gênero, Interseccionalidade e Ontologia</small><p>Investiga desigualdades, silenciamentos, sujeitos da ciência e saberes situados, em diálogo com Haraway, Schiebinger e Crenshaw.</p></div>
@@ -1088,7 +1099,7 @@ html.rv-on .rv.in{opacity:1;transform:translate3d(0,0,0)}
         <div class="u rb"></div>
         <p class="np-intro">Fique por dentro do que acontece no PANDORA: novidades, eventos, publicações e registros do nosso dia a dia.</p>
       </div>
-      <div class="np-list" id="np-list"><article class="np-card" data-post="p1" tabindex="0" role="link" aria-label="Abrir notícia: Nasce o site do PANDORA: uma caixa-preta aberta para o mundo"><div class="np-cover"><img src="public/N1.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-body"><h3>Nasce o site do PANDORA: uma caixa-preta aberta para o mundo</h3><p class="np-excerpt">O Grupo de Pesquisa PANDORA (UACB/CSTR/UFCG) lança seu site oficial. Mais do que uma vitrine, a plataforma é uma ferramenta de democratização do conhecimento, memória do grupo e ponte entre ciência, tecnologia e sociedade.</p><span class="np-date">07/11/2026</span><span class="np-more">Ler notícia</span></div></article></div>
+      <div class="np-list" id="np-list"><article class="np-card" data-post="p1795722145800" tabindex="0" role="link" aria-label="Abrir notícia: PANDORA participa da primeira Feira de Profissões da UFCG"><div class="np-cover"><img src="public/NFE.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-body"><h3>PANDORA participa da primeira Feira de Profissões da UFCG</h3><p class="np-excerpt">O Grupo de Pesquisa PANDORA participou, no dia 25, da primeira Feira de Profissões da UFCG. Durante o evento, o grupo expôs seus projetos e compartilhou informações sobre suas linhas de pesquisa com os visitantes.</p><span class="np-date">25/11/2026</span><span class="np-more">Ler notícia</span></div></article><article class="np-card" data-post="p1795720855274" tabindex="0" role="link" aria-label="Abrir notícia: PANDORA realiza Minicurso de Astronomia e Oficina de Telescópios para professores de Ciências"><div class="np-cover"><img src="public/NOBS.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-body"><h3>PANDORA realiza Minicurso de Astronomia e Oficina de Telescópios para professores de Ciências</h3><p class="np-excerpt">O Grupo de Pesquisa PANDORA promoveu, no dia 23 de novembro, o Minicurso de Astronomia e a Oficina de Manuseio e Montagem de Telescópios voltados para professores de Ciências. A atividade foi ministrada pelo Prof. Dr. Caio Correia, das 15h às 17h, no Auditório da Direção do CSTR/UFCG.</p><span class="np-date">23/11/2026</span><span class="np-more">Ler notícia</span></div></article><article class="np-card" data-post="p1" tabindex="0" role="link" aria-label="Abrir notícia: Nasce o site do PANDORA: uma caixa-preta aberta para o mundo"><div class="np-cover"><img src="public/N1.webp" alt="" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-body"><h3>Nasce o site do PANDORA: uma caixa-preta aberta para o mundo</h3><p class="np-excerpt">O Grupo de Pesquisa PANDORA (UACB/CSTR/UFCG) lança seu site oficial. Mais do que uma vitrine, a plataforma é uma ferramenta de democratização do conhecimento, memória do grupo e ponte entre ciência, tecnologia e sociedade.</p><span class="np-date">07/11/2026</span><span class="np-more">Ler notícia</span></div></article></div>
       <p class="np-empty" id="np-empty" hidden="">Nenhuma notícia publicada ainda.</p>
     </div>
   </section>
@@ -1097,18 +1108,41 @@ html.rv-on .rv.in{opacity:1;transform:translate3d(0,0,0)}
 <div aria-labelledby="tab-noticias" class="tab-panel" id="painel-noticia" role="tabpanel" hidden="">
   <section id="np-post-view">
     <div class="w">
-      <article class="np-post" id="np-post" aria-live="polite"><a class="np-back" href="#noticias">← Voltar para notícias</a><h1>Nasce o site do PANDORA: uma caixa-preta aberta para o mundo</h1><div class="np-post-meta"><span>07/11/2026</span><span>Equipe PANDORA</span></div><div class="np-gallery" data-gal=""><div class="np-slide is-active" data-slide="0"><img src="public/N3.gif" alt="Nasce o site do PANDORA: uma caixa-preta aberta para o mundo" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div></div><div class="np-content"><h4 style="text-align:center">Abrir caixas-pretas também na web</h4>
-<p style="text-align:justify">Inspirado no gesto que dá nome ao grupo de pesquisa PANDORA, o de abrir as caixas-pretas da ciência e da tecnologia, este site foi pensado como um exercício de transparência e acessibilidade. Se o grupo de pesquisa PANDORA investiga como o conhecimento científico é produzido, silenciado e democratizado, nada mais coerente do que tornar pública a própria estrutura do grupo: suas linhas de pesquisa (TED, GIO e CTS), seus integrantes, seus editais e sua produção acadêmica.</p>
+      <article class="np-post" id="np-post" aria-live="polite"><a class="np-back" href="#noticias">← Voltar para notícias</a><h1>PANDORA participa da primeira Feira de Profissões da UFCG</h1><div class="np-post-meta"><span>25/11/2026</span><span>Equipe PANDORA</span></div><div class="np-gallery" data-gal=""><div class="np-slide is-active" data-slide="0"><img src="public/s3.jpeg" alt="PANDORA participa da primeira Feira de Profissões da UFCG" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-slide" data-slide="1"><img src="public/jn.jpeg" alt="PANDORA participa da primeira Feira de Profissões da UFCG" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-slide" data-slide="2"><img src="public/s2.jpeg" alt="PANDORA participa da primeira Feira de Profissões da UFCG" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><div class="np-slide" data-slide="3"><img src="public/s4.jpeg" alt="PANDORA participa da primeira Feira de Profissões da UFCG" loading="lazy" onerror="this.onerror=null;this.src='public/FOTO.webp'"></div><button type="button" class="np-arrow prev" data-gal-prev="" aria-label="Mídia anterior">‹</button><button type="button" class="np-arrow next" data-gal-next="" aria-label="Próxima mídia">›</button><div class="np-dots"><button type="button" data-gal-dot="0" aria-current="true" aria-label="Ir para mídia 1"></button><button type="button" data-gal-dot="1" aria-current="false" aria-label="Ir para mídia 2"></button><button type="button" data-gal-dot="2" aria-current="false" aria-label="Ir para mídia 3"></button><button type="button" data-gal-dot="3" aria-current="false" aria-label="Ir para mídia 4"></button></div><div class="np-counter">1 / 4</div></div><div class="np-content"><style>
+    .video-container {
+        width: 100%;
+        max-width: 900px;
+        margin: 30px auto;
+        overflow: hidden;
+        border-radius: 12px;
+        background: #000;
+        aspect-ratio: 16 / 9;
+        box-shadow: 0 4px 18px #0002;
+    }
 
-<p style="text-align:justify">O PANDORA (Práticas Analíticas e Narrativas de Democratização, Ontologia e Resistência Ativa) parte da ideia de que democratizar a ciência é deixar ver como a pesquisa funciona, e não apenas seus resultados. Na prática, isso significa que licenciandos, egressos, pesquisadores externos e a comunidade em geral podem consultar, em um só lugar, os projetos em andamento, os trabalhos defendidos e as ações desenvolvidas no contexto do Sertão Paraibano.</p>
+    .video-container iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+    }
+</style>
 
-<h4 style="text-align:center">Memória e continuidade</h4>
-<p style="text-align:justify">O site também é um exercício de memória. Ao registrar projetos, integrantes egressos, defesas e publicações, o PANDORA constrói um arquivo vivo de sua própria trajetória. Ao manter esse registro público, o grupo garante continuidade para quem vem depois, para quem pesquisa o tema e para a própria comunidade acadêmica.</p>
+<p>
+    O Grupo de Pesquisa PANDORA participou, no dia 25, da primeira Feira de Profissões da UFCG. Durante o evento, o grupo expôs seus projetos e compartilhou informações sobre suas linhas de pesquisa com os visitantes.
+</p>
 
-<h4 style="text-align:center">Um convite</h4>
-<p style="text-align:justify">Este site é, portanto, mais do que um lançamento: é um convite. Um convite a conhecer o PANDORA, a acompanhar suas ações, a se inscrever em seus editais, a ler suas publicações e, sobretudo, a participar. Se o grupo se propõe a abrir caixas-pretas, o site é a primeira delas que se abre ao mundo.</p>
+<p>
+    Os participantes do grupo se mobilizaram para a preparação dos materiais da exposição. Ao longo do evento, o estande do PANDORA contou com momentos de pintura em tela, abordando o tema "mulheres na ciência", além de apresentações sobre prompts e informações sobre Inteligência Artificial (IA) e como utilizá-la de forma consciente e adequada nos estudos.
+</p>
 
-<p style="text-align:justify">Seja bem-vindo(a). A caixa está aberta.</p></div></article>
+<p>
+    A participação teve como objetivo apresentar o trabalho desenvolvido pelo PANDORA, aproximar a comunidade acadêmica das atividades de pesquisa e divulgar e incentivar o interesse de estudantes pelas áreas de ciência e tecnologia.
+</p>
+
+<div class="video-container">
+    <iframe src="https://drive.google.com/file/d/1ye09U290aeRqvFu67PU9LsdipW7EjLn0/preview" allow="autoplay; fullscreen" allowfullscreen="">
+    </iframe>
+</div></div></article>
     </div>
   </section>
 </div>
@@ -1154,11 +1188,11 @@ criativa e socialmente comprometida." data-url="https://dspace.sti.ufcg.edu.br/h
 CIÊNCIAS BIOLÓGICAS (UACB/CSTR/UFCG)</td><td data-label="Autoria">José Anselmo Filho Barbosa Moura;  Vinícius Lins Martins; Luiz Eduardo Medeiros da Cruz Silva; Maria  Kamylla e Silva Xavier</td><td data-label="Linha"><span class="tag" style="--c:#ed7128">CTS</span></td><td data-label="Tipo">Resumo</td><td data-label="Acesso"><button type="button" class="table-action" title="Detalhes da publicação">Acessar</button></td></tr></tbody></table></div></div></section></div>
 <div aria-labelledby="tab-editais" class="tab-panel" id="painel-editais" role="tabpanel" style="" hidden="">
 <section class="alt" id="editais"><div class="w"><h2>Editais e seleção</h2><div class="u rb"></div>
-<article class="call-edit" data-status="Aberto" data-insc-url="" data-appeal-email="" data-result-url="" data-macro-url="" data-hide-requirements="1"><div class="edit-top"><span class="edit-badge">EDITAL Nº 01/2026</span><span class="edit-status"><i></i> Aberto</span></div><p class="edit-kicker">UACB · CSTR · UFCG · Campus Patos</p><h3>Seleção de participantes para o Grupo de Pesquisa PANDORA</h3><p class="edit-intro">A Coordenação do Grupo de Pesquisa PANDORA, vinculado à Unidade Acadêmica de Ciências Biológicas (UACB) do Centro de Saúde e Tecnologia Rural (CSTR) da Universidade Federal de Campina Grande (UFCG), Campus de Patos – PB, no uso de suas atribuições, torna pública a abertura de inscrições para o processo seletivo de participantes, conforme as normas e condições estabelecidas neste edital.</p><h4>Distribuição das vagas</h4><div class="studio-edital-vacancies vacancy-list"><div data-vacancy="TED" data-count="4"><span class="vacancy-dot ted"></span><span><b>TED</b><small>Tecnologias Emergentes e Democratização</small></span><strong>4 vagas</strong></div><div data-vacancy="GIO" data-count="4"><span class="vacancy-dot gio"></span><span><b>GIO</b><small>Gênero, Interseccionalidade e Ontologia</small></span><strong>4 vagas</strong></div><div data-vacancy="CTS" data-count="4"><span class="vacancy-dot cts"></span><span><b>CTS</b><small>Ciência, Tecnologia, Sociedade e Ambiente</small></span><strong>4 vagas</strong></div></div><h4>Datas importantes</h4><div class="studio-edital-schedule" data-custom-style="true" data-font-size="11" data-text-color="#233b55" data-cell-space="11" style="font-size:11px;color:#233b55"><table style="--sched-padding:11px;--sched-color:#233b55;--sched-font:11px"><thead><tr><th>Etapa</th><th>Informações</th></tr></thead><tbody><tr><td data-label="Etapa">Inscrições</td><td data-label="Informações">5 a 10 de novembro de 2026</td></tr><tr><td data-label="Etapa">Entrevistas</td><td data-label="Informações">13 e 14 de novembro de 2026</td></tr><tr><td data-label="Etapa">Resultado</td><td data-label="Informações">16 de novembro de 2026</td></tr></tbody></table></div><div class="studio-next-step" data-ns-title=""><div class="ns-sel" data-release="1"><h4 class="ns-sel-title">Resultado final da seleção</h4><p class="ns-sel-text"><b>Atenção:</b> abaixo está a lista com os nomes dos/das candidatos/as <b>selecionados/as </b>e do<b> cadastro reserva</b>. O nome de cada candidato/a consta na linha temática correspondente ao resultado da sua aprovação ou classificação no cadastro reserva.</p><div class="ns-sel-grid"><div class="ns-sel-line" data-line="TED" style="--c:#138d50"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">TED</span><em class="ns-sel-count">2</em></h6><ol><li>Emanuelly Laila Vieira Carneiro</li><li>Paulo Henrique Firmino da Silva</li></ol></div><div class="ns-sel-line" data-line="GIO" style="--c:#1764a0"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">GIO</span><em class="ns-sel-count">4</em></h6><ol><li>Fabiola Albuquerque de Sousa</li><li>Francisca Alves Farias</li><li>João Gabriel Nunes Vieira</li><li>Maria Luiza Ribeiro Nunes</li></ol><h6 class="ns-res-h">Cadastro reserva</h6><ol class="ns-res"><li>Kagila Batista Alves Amorim</li></ol></div><div class="ns-sel-line" data-line="CTS" style="--c:#ed7128"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">CTS</span><em class="ns-sel-count">3</em></h6><ol><li>Fernanda Abrantes Lisboa</li><li>Maria Evilly Ferreira de Amorim Lucena</li><li>Welliton Wilian Silva de Oliveira</li></ol></div></div></div></div><div class="studio-edital-req-wrap" hidden=""><h4>Quem pode se inscrever?</h4><div class="edit-notice studio-edital-requirements" style="white-space:pre-line"><b>Critérios de participação</b><p>Critérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoEstar regularmente matriculado(a) ou já ter concluído curso de graduação em instituição de ensino superior reconhecida pelo MEC.
+<article class="call-edit studio-ended" data-status="Encerrado" data-insc-url="" data-appeal-email="" data-result-url="" data-macro-url="" data-hide-requirements="1"><div class="edital-closed-head"><div><span class="edit-badge">EDITAL Nº 01/2026</span><h3>Seleção de participantes para o Grupo de Pesquisa PANDORA</h3><span class="edit-status">Processo encerrado</span></div><button type="button" class="edital-expand" aria-expanded="false">Ver informações do edital ↓</button></div><div class="edital-closed-body" hidden=""><div class="edit-top"><span class="edit-badge">EDITAL Nº 01/2026</span><span class="edit-status"><i></i> Aberto</span></div><p class="edit-kicker">UACB · CSTR · UFCG · Campus Patos</p><h3>Seleção de participantes para o Grupo de Pesquisa PANDORA</h3><p class="edit-intro">A Coordenação do Grupo de Pesquisa PANDORA, vinculado à Unidade Acadêmica de Ciências Biológicas (UACB) do Centro de Saúde e Tecnologia Rural (CSTR) da Universidade Federal de Campina Grande (UFCG), Campus de Patos – PB, no uso de suas atribuições, torna pública a abertura de inscrições para o processo seletivo de participantes, conforme as normas e condições estabelecidas neste edital.</p><h4>Distribuição das vagas</h4><div class="studio-edital-vacancies vacancy-list"><div data-vacancy="TED" data-count="4"><span class="vacancy-dot ted"></span><span><b>TED</b><small>Tecnologias Emergentes e Democratização</small></span><strong>4 vagas</strong></div><div data-vacancy="GIO" data-count="4"><span class="vacancy-dot gio"></span><span><b>GIO</b><small>Gênero, Interseccionalidade e Ontologia</small></span><strong>4 vagas</strong></div><div data-vacancy="CTS" data-count="4"><span class="vacancy-dot cts"></span><span><b>CTS</b><small>Ciência, Tecnologia, Sociedade e Ambiente</small></span><strong>4 vagas</strong></div></div><h4>Datas importantes</h4><div class="studio-edital-schedule" data-custom-style="true" data-font-size="11" data-text-color="#233b55" data-cell-space="11" style="font-size:11px;color:#233b55"><table style="--sched-padding:11px;--sched-color:#233b55;--sched-font:11px"><thead><tr><th>Etapa</th><th>Informações</th></tr></thead><tbody><tr><td data-label="Etapa">Inscrições</td><td data-label="Informações">5 a 10 de novembro de 2026</td></tr><tr><td data-label="Etapa">Entrevistas</td><td data-label="Informações">13 e 14 de novembro de 2026</td></tr><tr><td data-label="Etapa">Resultado</td><td data-label="Informações">16 de novembro de 2026</td></tr></tbody></table></div><div class="studio-next-step" data-ns-title=""><div class="ns-sel" data-release="1"><h4 class="ns-sel-title">Resultado final da seleção</h4><p class="ns-sel-text"><b>Atenção:</b> abaixo está a lista com os nomes dos/das candidatos/as <b>selecionados/as </b>e do<b> cadastro reserva</b>. O nome de cada candidato/a consta na linha temática correspondente ao resultado da sua aprovação ou classificação no cadastro reserva.</p><div class="ns-sel-grid"><div class="ns-sel-line" data-line="TED" style="--c:#138d50"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">TED</span><em class="ns-sel-count">2</em></h6><ol><li>Emanuelly Laila Vieira Carneiro</li><li>Paulo Henrique Firmino da Silva</li></ol></div><div class="ns-sel-line" data-line="GIO" style="--c:#1764a0"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">GIO</span><em class="ns-sel-count">4</em></h6><ol><li>Fabiola Albuquerque de Sousa</li><li>Francisca Alves Farias</li><li>João Gabriel Nunes Vieira</li><li>Maria Luiza Ribeiro Nunes</li></ol><h6 class="ns-res-h">Cadastro reserva</h6><ol class="ns-res"><li>Kagila Batista Alves Amorim</li></ol></div><div class="ns-sel-line" data-line="CTS" style="--c:#ed7128"><h6><span class="ns-sel-dot"></span><span class="ns-sel-name">CTS</span><em class="ns-sel-count">3</em></h6><ol><li>Fernanda Abrantes Lisboa</li><li>Maria Evilly Ferreira de Amorim Lucena</li><li>Welliton Wilian Silva de Oliveira</li></ol></div></div></div></div><div class="studio-edital-req-wrap" hidden=""><h4>Quem pode se inscrever?</h4><div class="edit-notice studio-edital-requirements" style="white-space:pre-line"><b>Critérios de participação</b><p>Critérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoCritérios de participaçãoEstar regularmente matriculado(a) ou já ter concluído curso de graduação em instituição de ensino superior reconhecida pelo MEC.
 
 - Para discentes matriculados em cursos de Graduação do CSTR/UFCG: possuir disponibilidade para participar das reuniões gerais mensais (que ocorrem de forma remota no primeiro sábado de cada mês) e demonstrar capacidade de interação e trabalho em equipe.
 
-- Para membros externos ao CSTR/UFCG (discentes de graduação ou graduados): possuir disponibilidade para participar da atividade mensal do grupo (que ocorre de forma híbrida), e demonstrar capacidade de interação e trabalho em equipe.</p></div></div><div class="edit-actions"></div><div class="studio-appeal-slot"></div></article></div></section>
+- Para membros externos ao CSTR/UFCG (discentes de graduação ou graduados): possuir disponibilidade para participar da atividade mensal do grupo (que ocorre de forma híbrida), e demonstrar capacidade de interação e trabalho em equipe.</p></div></div><div class="edit-actions"></div><div class="studio-appeal-slot"></div></div></article></div></section>
 </div>
 </main>
 
@@ -1506,6 +1540,67 @@ if(document.fonts&&document.fonts.ready){document.fonts.ready.then(fit)}
 })();
 </script><script id="np-data" type="application/json">{
   "posts": [
+    {
+      "id": "p1795722145800",
+      "slug": "pandora-participa-da-primeira-feira-de-profissoes-da-ufcg",
+      "title": "PANDORA participa da primeira Feira de Profissões da UFCG",
+      "date": "2026-11-25",
+      "author": "Equipe PANDORA",
+      "tag": "NOTÍCIA",
+      "cover": "public/NFE.webp",
+      "excerpt": "O Grupo de Pesquisa PANDORA participou, no dia 25, da primeira Feira de Profissões da UFCG. Durante o evento, o grupo expôs seus projetos e compartilhou informações sobre suas linhas de pesquisa com os visitantes.",
+      "content": "<style>\n    .video-container {\n        width: 100%;\n        max-width: 900px;\n        margin: 30px auto;\n        overflow: hidden;\n        border-radius: 12px;\n        background: #000;\n        aspect-ratio: 16 / 9;\n        box-shadow: 0 4px 18px #0002;\n    }\n\n    .video-container iframe {\n        width: 100%;\n        height: 100%;\n        border: 0;\n    }\n<\/style>\n\n<p>\n    O Grupo de Pesquisa PANDORA participou, no dia 25, da primeira Feira de Profissões da UFCG. Durante o evento, o grupo expôs seus projetos e compartilhou informações sobre suas linhas de pesquisa com os visitantes.\n<\/p>\n\n<p>\n    Os participantes do grupo se mobilizaram para a preparação dos materiais da exposição. Ao longo do evento, o estande do PANDORA contou com momentos de pintura em tela, abordando o tema \"mulheres na ciência\", além de apresentações sobre prompts e informações sobre Inteligência Artificial (IA) e como utilizá-la de forma consciente e adequada nos estudos.\n<\/p>\n\n<p>\n    A participação teve como objetivo apresentar o trabalho desenvolvido pelo PANDORA, aproximar a comunidade acadêmica das atividades de pesquisa e divulgar e incentivar o interesse de estudantes pelas áreas de ciência e tecnologia.\n<\/p>\n\n<div class=\"video-container\">\n    <iframe\n        src=\"https://drive.google.com/file/d/1ye09U290aeRqvFu67PU9LsdipW7EjLn0/preview\"\n        allow=\"autoplay; fullscreen\"\n        allowfullscreen>\n    <\/iframe>\n<\/div>",
+      "media": [
+        {
+          "type": "image",
+          "src": "public/s3.jpeg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "public/jn.jpeg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "public/s2.jpeg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "public/s4.jpeg",
+          "alt": ""
+        }
+      ]
+    },
+    {
+      "id": "p1795720855274",
+      "slug": "pandora-realiza-minicurso-de-astronomia-e-oficina-de-telescopios-para-professores-de-ciencias",
+      "title": "PANDORA realiza Minicurso de Astronomia e Oficina de Telescópios para professores de Ciências",
+      "date": "2026-11-23",
+      "author": "Equipe PANDORA",
+      "tag": "NOTÍCIA",
+      "cover": "public/NOBS.webp",
+      "excerpt": "O Grupo de Pesquisa PANDORA promoveu, no dia 23 de novembro, o Minicurso de Astronomia e a Oficina de Manuseio e Montagem de Telescópios voltados para professores de Ciências. A atividade foi ministrada pelo Prof. Dr. Caio Correia, das 15h às 17h, no Auditório da Direção do CSTR/UFCG.",
+      "content": "<p style=\"text-align:justify\">O Grupo de Pesquisa PANDORA promoveu, no dia 23 de novembro, o Minicurso de Astronomia e a Oficina de Manuseio e Montagem de Telescópios voltados para professores de Ciências. A atividade foi ministrada pelo Prof. Dr. Caio Correia, das 15h às 17h, no Auditório da Direção do CSTR/UFCG.<\/p>\n\n<p style=\"text-align:justify\">Com 25 vagas gratuitas e inscrições abertas até 21 de novembro, o minicurso teve como objetivo aproximar os professores de Ciências dos conceitos básicos da Astronomia e capacitá-los no manuseio e na montagem de telescópios, incentivando práticas pedagógicas que possam ser levadas para a sala de aula.<\/p>\n\n<p style=\"text-align:justify\">Já às 19h, foi realizada uma observação astronômica no campo de futebol do campus, aberta ao público. O momento permitiu que os participantes colocassem em prática os conhecimentos adquiridos e que a comunidade pudesse observar o céu com o auxílio dos telescópios montados durante a oficina.<\/p>",
+      "media": [
+        {
+          "type": "image",
+          "src": "public/lua.jpeg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "public/telescopio.jpeg",
+          "alt": ""
+        },
+        {
+          "type": "image",
+          "src": "public/obs.jpeg",
+          "alt": ""
+        }
+      ]
+    },
     {
       "id": "p1",
       "slug": "nasce-o-site-do-pandora-uma-caixa-preta-aberta-para-o-mundo",
